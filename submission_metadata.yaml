@@ -12,7 +12,7 @@ team_members:
 
 github_repo: "https://github.com/rj25baria/ai_candidate-ranking_system"
 
-sandbox_link: "https://rj25baria.github.io/ai_candidate-ranking_system/dashboard/index.html"
+sandbox_link: "https://colab.research.google.com/github/rj25baria/ai_candidate-ranking_system/blob/main/sandbox.ipynb"
 
 reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission.csv"
 
