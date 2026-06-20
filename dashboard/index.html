@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Candidate Ranking Dashboard</title>
+    <!-- Modern Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="glow-bg"></div>
+    <div class="glow-bg glow-bg-2"></div>
+    
+    <div class="container">
+        <header class="hero">
+            <div class="badge">Redrob Hackathon</div>
+            <h1>Top Candidates <span class="gradient-text">Shortlist</span></h1>
+            <p>Intelligent discovery & ranking for the Senior AI Engineer position. Ranked from a pool of 100,000 candidates.</p>
+        </header>
+
+        <main class="dashboard">
+            <div class="table-header glass-panel">
+                <div class="col-rank">Rank</div>
+                <div class="col-id">Candidate ID</div>
+                <div class="col-score">AI Score</div>
+                <div class="col-action">Details</div>
+            </div>
+            
+            <div id="candidate-list" class="candidate-list">
+                <!-- JavaScript will populate candidates here -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Data & Logic -->
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

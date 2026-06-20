@@ -1,0 +1,44 @@
+team_name: "AI-Ranker-Pro"
+
+primary_contact:
+  name: "User"
+  email: "user@example.com"
+  phone: "+91-0000000000"
+
+team_members:
+  - name: "User"
+    email: "user@example.com"
+    role: "ML Engineer"
+
+github_repo: "https://github.com/rj25baria/ai_candidate-ranking_system"
+
+sandbox_link: "https://rj25baria.github.io/ai_candidate-ranking_system/dashboard/index.html"
+
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission.csv"
+
+compute:
+  platform: "Local System"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.12"
+  os: "Windows"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+ai_tools_used:
+  - "Gemini 1.5 Pro"
+
+ai_usage_summary: |
+  Used Gemini to help design the robust heuristic logic, parse the dataset, and write the Python ranking script.
+
+methodology_summary: |
+  Rule-based ranker with intelligent text-matching heuristics to simulate semantic understanding while remaining incredibly fast. The system heavily penalizes irrelevant current job titles (Keyword Stuffers) and immediately flags honeypots (too many 'expert' skills with 0 months duration). It scores candidates based on their years of experience, explicitly matched JD keywords within their career history text, location constraints, and uses the behavioral signals as a final engagement multiplier. Runtime is < 15 seconds for 100K candidates on a single CPU core, fully satisfying the constraints.
+
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true

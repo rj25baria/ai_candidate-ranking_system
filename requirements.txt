@@ -1,0 +1,2 @@
+# No external dependencies required. 
+# The solution uses only Python standard libraries to ensure blazing fast execution on CPU.
